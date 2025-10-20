@@ -1,0 +1,13 @@
+--- Wyniki analizy ---
+Liczby: 4 5 6 7
+Liczba wszystkich wartości: 4
+Suma: 22
+Średnia: 5.50
+Wariancja: 1.25
+Odchylenie standardowe: 1.12
+Liczba dodatnich: 4
+Liczba ujemnych: 0
+Liczba zer: 0
+Największa wartość: 7
+Najmniejsza wartość: 4
+Liczby w odwrotnej kolejności: 7 6 5 4
